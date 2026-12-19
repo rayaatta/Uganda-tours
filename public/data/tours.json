@@ -1,0 +1,617 @@
+{
+  "tourStyles": [
+    "Gorilla trekking",
+    "Safari",
+    "Mountain trek",
+    "Chimpanzee trekking",
+    "Adventure",
+    "Family"
+  ],
+  "tours": [
+    {
+      "slug": "rwenzori-margherita-trek",
+      "title": "Rwenzori Margherita Peak Trek",
+      "summary": "Seven days on the Central Circuit to Africa’s third highest peak, through rainforest, bogs and glaciers.",
+      "days": 7,
+      "price": 2150,
+      "rating": 4.9,
+      "reviews": 64,
+      "groupMax": 10,
+      "style": "Mountain trek",
+      "pace": "Active",
+      "destinations": [
+        "rwenzori-mountains"
+      ],
+      "photo": "rwenzoriTrek",
+      "gallery": [
+        "rwenzoriTrek",
+        "rwenzori",
+        "lobelia"
+      ],
+      "route": "Mihunga Gate, Nyabitaba, Bujuku, Elena, Margherita Peak, Kitandara",
+      "badge": "Summit trek",
+      "highlights": [
+        "Seven days and six nights on the Central Circuit",
+        "Summit Margherita Peak at 5,109 m",
+        "Walk through five vegetation zones, from bamboo forest to glacier",
+        "Guide, chef and porters carry the camp and cook your meals"
+      ],
+      "itinerary": [
+        {
+          "title": "Mihunga Gate to Nyabitaba Hut",
+          "body": "Meet your guide, chef and porters at Mihunga gate (1,615 m). Trek through bamboo forest and along the Mubuku River to Nyabitaba Hut (2,651 m). About 5 to 6 hours."
+        },
+        {
+          "title": "Nyabitaba to John Matte Hut",
+          "body": "Cross the Mubuku and Bujuku rivers and climb through giant heather and lobelia to John Matte Hut (3,380 m). About 6 to 7 hours."
+        },
+        {
+          "title": "John Matte to Bujuku Hut",
+          "body": "Enter the Bigo bogs and pass the giant lobelias of the Lower Bigo. On a clear day, Mount Baker and Mount Stanley appear above Bujuku Lake. Overnight at Bujuku Hut (3,962 m). About 5 to 6 hours."
+        },
+        {
+          "title": "Bujuku to Elena Hut",
+          "body": "Climb through Groundsel Gully and over Scott-Elliott Pass (4,372 m) to Elena Hut (4,541 m). Your guide checks your summit gear this afternoon. About 4 to 5 hours."
+        },
+        {
+          "title": "Margherita Peak summit day",
+          "body": "Start before dawn, cross the Stanley Plateau glacier and climb to Margherita Peak at 5,109 m. Descend to Kitandara Hut (4,027 m). About 7 or more hours; for fit walkers with a head for heights."
+        },
+        {
+          "title": "Kitandara to Guy Yeoman Hut",
+          "body": "Cross Freshfield Pass (4,282 m), with views west to the Congo, then descend past Bujongolo to Guy Yeoman Hut (3,450 m). About 5 to 6 hours."
+        },
+        {
+          "title": "Descend to Mihunga Gate",
+          "body": "Walk down to Nyabitaba Hut for lunch, then continue to Mihunga gate (1,615 m). Your trek crew and local community welcome you back; transfer to your lodge or Kasese."
+        }
+      ],
+      "included": [
+        "6 nights in mountain huts",
+        "All meals on the trek, prepared by your chef",
+        "Park fees and Rwenzori rescue fees",
+        "Licensed mountain guide, chef and porters",
+        "Bottled drinking water",
+        "Summit gear: crampons, harness, ropes and ice axe"
+      ],
+      "excluded": [
+        "International flights",
+        "Uganda visa (apply online before travel)",
+        "Travel insurance",
+        "Personal hiking gear and sleeping bag",
+        "Tips for the mountain crew"
+      ],
+      "departs": {
+        "weekday": 1,
+        "every": 14
+      }
+    },
+    {
+      "slug": "classic-uganda",
+      "title": "Classic Uganda: Gorillas, Chimps & Savanna",
+      "summary": "The whole story in ten days: Murchison Falls, Kibale, Queen Elizabeth and a mountain gorilla family in Bwindi.",
+      "days": 10,
+      "price": 4250,
+      "rating": 4.9,
+      "reviews": 312,
+      "groupMax": 12,
+      "style": "Safari",
+      "pace": "Moderate",
+      "destinations": [
+        "murchison-falls",
+        "kibale",
+        "queen-elizabeth",
+        "bwindi"
+      ],
+      "photo": "gorilla",
+      "gallery": [
+        "gorilla",
+        "falls",
+        "kazinga"
+      ],
+      "route": "Entebbe, Murchison Falls, Kibale, Queen Elizabeth, Bwindi",
+      "badge": "Best seller",
+      "highlights": [
+        "Boat cruise to the base of Murchison Falls",
+        "Chimpanzee tracking in Kibale Forest",
+        "Kazinga Channel cruise and tree-climbing lions",
+        "Mountain gorilla trek in Bwindi",
+        "Ziwa Rhino Sanctuary on foot"
+      ],
+      "itinerary": [
+        {
+          "title": "Arrive in Entebbe",
+          "body": "Met at Entebbe International Airport and driven to your hotel. Evening briefing with your guide."
+        },
+        {
+          "title": "Ziwa Rhino Sanctuary to Murchison Falls",
+          "body": "Drive north through Kampala and stop at Ziwa Rhino Sanctuary to track white rhino on foot. Continue to Murchison Falls National Park and stand at the top of the falls."
+        },
+        {
+          "title": "Murchison game drive and Nile cruise",
+          "body": "Morning game drive for lions, elephants, giraffes and buffalo. After lunch, cruise the Victoria Nile to the base of Murchison Falls."
+        },
+        {
+          "title": "To Kibale Forest",
+          "body": "Drive south through Hoima and Fort Portal, with tea plantations and crater lakes along the way. Overnight near Kibale National Park."
+        },
+        {
+          "title": "Chimpanzees of Kibale",
+          "body": "Track a habituated chimpanzee family in Kibale Forest. In the afternoon, walk the Bigodi Wetland Sanctuary boardwalk."
+        },
+        {
+          "title": "To Queen Elizabeth National Park",
+          "body": "Drive to Queen Elizabeth, with a stop at the crater lakes. Evening game drive on the Kasenyi plains."
+        },
+        {
+          "title": "Kazinga Channel and Ishasha",
+          "body": "Morning cruise on the Kazinga Channel to see hippos, elephants and waterbirds. In the afternoon, search the Ishasha sector for tree-climbing lions."
+        },
+        {
+          "title": "To Bwindi Impenetrable Forest",
+          "body": "Drive through the Kigezi hills to Bwindi. Rest at your lodge and prepare for the gorilla trek."
+        },
+        {
+          "title": "Mountain gorillas of Bwindi",
+          "body": "Trek into Bwindi with a ranger guide and spend one hour with a habituated mountain gorilla family. In the afternoon, visit a Batwa community."
+        },
+        {
+          "title": "Return to Entebbe",
+          "body": "Drive back to Entebbe, or fly from Kihihi or Kisoro, and transfer to the airport for your flight home."
+        }
+      ],
+      "included": [
+        "9 nights in lodges",
+        "All breakfasts, 8 lunches and 8 dinners",
+        "4x4 safari Land Cruiser with pop-up roof",
+        "Park fees and one gorilla trekking permit",
+        "Kibale chimpanzee permit",
+        "Local English-speaking guide",
+        "Bottled water in the vehicle",
+        "Airport transfers"
+      ],
+      "excluded": [
+        "International flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks and personal items",
+        "Tips for guide and lodge staff"
+      ],
+      "departs": {
+        "weekday": 6,
+        "every": 7
+      }
+    },
+    {
+      "slug": "bwindi-gorilla-3-day",
+      "title": "3-Day Bwindi Gorilla Trek",
+      "summary": "A short, focused trip to Bwindi Impenetrable Forest to meet a mountain gorilla family and the Batwa community.",
+      "days": 3,
+      "price": 1770,
+      "rating": 4.9,
+      "reviews": 128,
+      "groupMax": 8,
+      "style": "Gorilla trekking",
+      "pace": "Moderate",
+      "destinations": [
+        "bwindi"
+      ],
+      "photo": "bwindi",
+      "gallery": [
+        "bwindi",
+        "gorilla",
+        "forestWalk"
+      ],
+      "route": "Entebbe, Bwindi, Entebbe",
+      "badge": "Bucket list",
+      "highlights": [
+        "One hour with a habituated mountain gorilla family",
+        "Batwa cultural experience",
+        "Scenic drive through the Kigezi hills",
+        "Gorilla permit and park fees included"
+      ],
+      "itinerary": [
+        {
+          "title": "Entebbe to Bwindi",
+          "body": "Early start from Entebbe or Kampala for the scenic drive to Bwindi Impenetrable National Park. Check in at your lodge near the Buhoma or Rushaga sector."
+        },
+        {
+          "title": "Gorilla trekking in Bwindi",
+          "body": "Briefing at the park headquarters, then trek with ranger guides to find a habituated mountain gorilla family. Spend one hour with the gorillas. Afternoon Batwa cultural experience."
+        },
+        {
+          "title": "Return to Entebbe",
+          "body": "Drive back to Entebbe for your evening flight, or continue to Kigali on request."
+        }
+      ],
+      "included": [
+        "2 nights in a lodge near the trailhead",
+        "All meals",
+        "Gorilla trekking permit (US$800)",
+        "Park fees",
+        "4x4 safari vehicle and driver-guide",
+        "Airport transfers"
+      ],
+      "excluded": [
+        "International flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 5,
+        "every": 7
+      }
+    },
+    {
+      "slug": "murchison-falls-safari",
+      "title": "Murchison Falls Safari & Ziwa Rhino",
+      "summary": "Three days of Nile boat cruises, the top of the falls and Big Five game drives, with rhino tracking on the way.",
+      "days": 3,
+      "price": 1178,
+      "rating": 4.8,
+      "reviews": 96,
+      "groupMax": 10,
+      "style": "Safari",
+      "pace": "Easy",
+      "destinations": [
+        "murchison-falls"
+      ],
+      "photo": "falls",
+      "gallery": [
+        "falls",
+        "boat",
+        "fallsClose"
+      ],
+      "route": "Kampala, Ziwa, Murchison Falls",
+      "badge": "Big Five",
+      "highlights": [
+        "Walk to the top of Murchison Falls",
+        "Boat cruise to the base of the falls",
+        "Game drives on the Buligi plains",
+        "Rhino tracking at Ziwa Rhino Sanctuary"
+      ],
+      "itinerary": [
+        {
+          "title": "Kampala to Murchison Falls",
+          "body": "Drive north with a stop at Ziwa Rhino Sanctuary for rhino tracking. Continue to the park and walk to the top of Murchison Falls."
+        },
+        {
+          "title": "Game drive and boat cruise",
+          "body": "Morning game drive across the Buligi peninsula. Afternoon boat cruise on the Victoria Nile to the base of the falls, with hippos and crocodiles on the banks."
+        },
+        {
+          "title": "Return to Kampala",
+          "body": "Sunrise game drive, then drive back to Kampala or Entebbe for your evening flight."
+        }
+      ],
+      "included": [
+        "2 nights in a safari lodge",
+        "All meals",
+        "Ziwa Rhino Sanctuary entry",
+        "Park fees",
+        "Nile boat cruise",
+        "4x4 safari vehicle and driver-guide",
+        "Bottled water"
+      ],
+      "excluded": [
+        "Flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 5,
+        "every": 7
+      }
+    },
+    {
+      "slug": "queen-elizabeth-safari",
+      "title": "Queen Elizabeth Wildlife Safari",
+      "summary": "Three days on the Kazinga Channel and the Kasenyi plains, with a drive to Ishasha for tree-climbing lions.",
+      "days": 3,
+      "price": 1250,
+      "rating": 4.8,
+      "reviews": 82,
+      "groupMax": 10,
+      "style": "Safari",
+      "pace": "Easy",
+      "destinations": [
+        "queen-elizabeth"
+      ],
+      "photo": "queen",
+      "gallery": [
+        "queen",
+        "kazinga",
+        "lions"
+      ],
+      "route": "Kampala, Queen Elizabeth, Kazinga Channel, Ishasha",
+      "highlights": [
+        "Kazinga Channel boat cruise",
+        "Tree-climbing lions in Ishasha",
+        "Game drives on the Kasenyi plains",
+        "Crater lakes on the route from Fort Portal"
+      ],
+      "itinerary": [
+        {
+          "title": "Kampala to Queen Elizabeth",
+          "body": "Drive west across the equator and through Fort Portal, with a stop at the crater lakes. Evening game drive on the Kasenyi plains."
+        },
+        {
+          "title": "Kazinga Channel and Ishasha",
+          "body": "Morning game drive, then an afternoon boat cruise on the Kazinga Channel past hippos, elephants and waterbirds. Overnight in the south of the park."
+        },
+        {
+          "title": "Ishasha lions and return",
+          "body": "Early drive to the Ishasha sector to look for tree-climbing lions, then return to Kampala or Entebbe."
+        }
+      ],
+      "included": [
+        "2 nights in a safari lodge",
+        "All meals",
+        "Park fees",
+        "Kazinga Channel boat cruise",
+        "4x4 safari vehicle and driver-guide",
+        "Bottled water"
+      ],
+      "excluded": [
+        "Flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 0,
+        "every": 7
+      }
+    },
+    {
+      "slug": "kibale-chimp-trek",
+      "title": "Kibale Chimpanzee Tracking",
+      "summary": "Three days in the primate capital of East Africa, with chimpanzee tracking, Bigodi Swamp and crater lakes.",
+      "days": 3,
+      "price": 980,
+      "rating": 4.9,
+      "reviews": 68,
+      "groupMax": 8,
+      "style": "Chimpanzee trekking",
+      "pace": "Moderate",
+      "destinations": [
+        "kibale"
+      ],
+      "photo": "chimp",
+      "gallery": [
+        "chimp",
+        "chimpTree",
+        "crater"
+      ],
+      "route": "Kampala, Fort Portal, Kibale, Bigodi",
+      "highlights": [
+        "Chimpanzee tracking in Kibale Forest",
+        "Bigodi Wetland Sanctuary boardwalk",
+        "Crater lakes and tea estates near Fort Portal",
+        "Small group of no more than 8 travellers"
+      ],
+      "itinerary": [
+        {
+          "title": "Kampala to Kibale",
+          "body": "Drive west through Mubende to Fort Portal, with a stop at the crater lakes. Continue to your lodge near Kibale National Park."
+        },
+        {
+          "title": "Chimpanzee tracking and Bigodi",
+          "body": "Morning trek in Kibale Forest to find a habituated chimpanzee family. Afternoon walk on the Bigodi Wetland Sanctuary boardwalk."
+        },
+        {
+          "title": "Fort Portal and return",
+          "body": "Morning walk to a crater lake or tea estate, then drive back to Kampala or Entebbe."
+        }
+      ],
+      "included": [
+        "2 nights in a lodge",
+        "All meals",
+        "Kibale chimpanzee permit",
+        "Bigodi Wetland Sanctuary fees",
+        "Park fees",
+        "4x4 safari vehicle and driver-guide",
+        "Bottled water"
+      ],
+      "excluded": [
+        "Flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 3,
+        "every": 7
+      }
+    },
+    {
+      "slug": "jinja-nile-adventure",
+      "title": "Jinja & the Nile Adventure",
+      "summary": "Four active days on the Nile: the source, white-water rafting and a hike to the Sipi Falls on Mount Elgon.",
+      "days": 4,
+      "price": 890,
+      "rating": 4.8,
+      "reviews": 56,
+      "groupMax": 12,
+      "style": "Adventure",
+      "pace": "Active",
+      "destinations": [
+        "jinja-nile"
+      ],
+      "photo": "nile",
+      "gallery": [
+        "nile",
+        "nileSign",
+        "boat"
+      ],
+      "route": "Kampala, Jinja, Sipi Falls",
+      "badge": "Adventure",
+      "highlights": [
+        "Boat ride to the Source of the Nile",
+        "Full day of white-water rafting",
+        "Sipi Falls hike and coffee tour",
+        "Riverside lodges and local food"
+      ],
+      "itinerary": [
+        {
+          "title": "Kampala to Jinja",
+          "body": "Drive east to Jinja and take a boat ride to the Source of the Nile. Afternoon walk through Jinja town."
+        },
+        {
+          "title": "White-water rafting",
+          "body": "Full day rafting on the Nile with licensed guides and safety gear. Beginners are welcome; lunch is served on the river."
+        },
+        {
+          "title": "To Sipi Falls",
+          "body": "Drive to the foothills of Mount Elgon. Afternoon hike to the Sipi Falls and a tour of a community coffee farm."
+        },
+        {
+          "title": "Return to Entebbe",
+          "body": "Early morning view of the falls, then drive back to Kampala or Entebbe for your flight."
+        }
+      ],
+      "included": [
+        "3 nights in riverside lodges",
+        "Breakfasts and rafting lunch",
+        "Source of the Nile boat ride",
+        "Rafting with licensed guides and safety gear",
+        "Sipi Falls hike and coffee tour",
+        "4x4 safari vehicle and driver-guide"
+      ],
+      "excluded": [
+        "Flights",
+        "Uganda visa",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 4,
+        "every": 7
+      }
+    },
+    {
+      "slug": "family-uganda-safari",
+      "title": "Family Uganda Safari",
+      "summary": "Eight easy days of boats, rhinos, elephants and waterfalls, built for children from six years old and their grown-ups.",
+      "days": 8,
+      "price": 2590,
+      "rating": 4.9,
+      "reviews": 68,
+      "groupMax": 16,
+      "style": "Family",
+      "pace": "Easy",
+      "destinations": [
+        "jinja-nile",
+        "murchison-falls",
+        "queen-elizabeth"
+      ],
+      "photo": "boat",
+      "gallery": [
+        "boat",
+        "kazinga",
+        "queen"
+      ],
+      "route": "Entebbe, Jinja, Murchison Falls, Queen Elizabeth",
+      "badge": "Ages 6+",
+      "highlights": [
+        "Boat rides on the Nile and Kazinga Channel",
+        "Rhino tracking at Ziwa",
+        "Family-friendly guides and short drives",
+        "Lodges with pools at every stop"
+      ],
+      "itinerary": [
+        {
+          "title": "Arrive in Entebbe",
+          "body": "Airport pickup and check-in at a hotel by Lake Victoria. Afternoon pool time and a trip briefing."
+        },
+        {
+          "title": "To Jinja and the Source of the Nile",
+          "body": "Drive to Jinja and take a short boat ride to the Source of the Nile. Picnic lunch by the river."
+        },
+        {
+          "title": "To Murchison Falls via Ziwa",
+          "body": "Travel north and track rhinos on foot at Ziwa Rhino Sanctuary. Continue to the park and see the top of the falls."
+        },
+        {
+          "title": "Murchison game drive and boat cruise",
+          "body": "Morning game drive, then an afternoon boat cruise to see hippos, elephants and birds at the base of the falls."
+        },
+        {
+          "title": "To Queen Elizabeth",
+          "body": "Scenic drive south via Hoima and Fort Portal, with a crater lake stop on the way."
+        },
+        {
+          "title": "Kazinga Channel and game drive",
+          "body": "Gentle boat cruise on the Kazinga Channel, then an afternoon game drive with a family-friendly guide."
+        },
+        {
+          "title": "Nature walk and crater lakes",
+          "body": "Short guided walk and picnic, then a free afternoon for swimming at the lodge."
+        },
+        {
+          "title": "Return to Entebbe",
+          "body": "Drive to Entebbe and transfer to the airport for your flight home."
+        }
+      ],
+      "included": [
+        "7 nights in family rooms",
+        "All breakfasts, 6 lunches and 5 dinners",
+        "Family-friendly guide",
+        "Park fees and boat cruises",
+        "4x4 safari vehicle",
+        "Rhino tracking at Ziwa",
+        "Airport transfers"
+      ],
+      "excluded": [
+        "International flights",
+        "Uganda visa",
+        "Gorilla permits (age 15+)",
+        "Travel insurance",
+        "Drinks",
+        "Tips"
+      ],
+      "departs": {
+        "weekday": 6,
+        "every": 14
+      }
+    }
+  ],
+  "addOns": [
+    {
+      "id": "transfer",
+      "label": "Private airport transfer",
+      "price": 70
+    },
+    {
+      "id": "guide",
+      "label": "Private guide for your party",
+      "price": 260
+    },
+    {
+      "id": "insurance",
+      "label": "Flexible cancellation cover",
+      "price": 95
+    }
+  ],
+  "roomTypes": [
+    {
+      "id": "shared",
+      "label": "Twin or double",
+      "note": "Share a room",
+      "supplement": 0
+    },
+    {
+      "id": "single",
+      "label": "Single room",
+      "note": "+25% of the tour price",
+      "supplement": 0.25
+    }
+  ]
+}

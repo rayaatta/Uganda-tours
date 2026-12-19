@@ -1,0 +1,234 @@
+{
+  "destinations": [
+    {
+      "slug": "rwenzori-mountains",
+      "name": "Rwenzori Mountains",
+      "region": "Western Uganda",
+      "photo": "rwenzori",
+      "summary": "Glaciers on the equator, giant lobelias and the 5,109 m Margherita Peak.",
+      "intro": "The Rwenzori Mountains rise along Uganda’s border with the DR Congo, with snow and ice on peaks that sit almost on the equator. The national park is a UNESCO World Heritage Site, with five vegetation zones, from bamboo forest to alpine moorland. The classic Central Circuit takes seven days and ends on Margherita Peak, Africa’s third highest summit.",
+      "bestTime": "June to August and December to February, when trails are drier and views are clearer",
+      "gettingThere": "About 6 to 7 hours by road from Kampala to Kasese or Fort Portal, or a short flight to Kasese",
+      "highlights": [
+        {
+          "title": "Margherita Peak",
+          "body": "Climb to 5,109 m on Mount Stanley, with glaciers, rock scrambles and a sunrise from the roof of Uganda."
+        },
+        {
+          "title": "The Central Circuit",
+          "body": "Seven days and six nights through bogs, giant heather and alpine lakes, with guides, chefs and porters."
+        },
+        {
+          "title": "Weird and wonderful plants",
+          "body": "Giant lobelias, groundsel trees and five vegetation zones that change with every day of the climb."
+        }
+      ]
+    },
+    {
+      "slug": "bwindi",
+      "name": "Bwindi Impenetrable Forest",
+      "region": "South-western Uganda",
+      "photo": "bwindi",
+      "summary": "Mountain gorillas in an ancient rainforest, with four trekking sectors.",
+      "intro": "Bwindi Impenetrable National Park protects nearly half of the world’s remaining mountain gorillas. Ancient rainforest covers steep hills and valleys, with four trekking sectors: Buhoma, Ruhija, Rushaga and Nkuringo. A ranger guide leads you to a habituated gorilla family, and you spend one unforgettable hour with them.",
+      "bestTime": "June to August and December to February for easier trails; gorilla trekking runs all year",
+      "gettingThere": "About 8 to 9 hours by road from Kampala, or a short flight to Kihihi or Kisoro",
+      "highlights": [
+        {
+          "title": "Gorilla trekking",
+          "body": "Hike forest trails with ranger guides and spend one hour with a habituated mountain gorilla family."
+        },
+        {
+          "title": "Batwa cultural experience",
+          "body": "Meet Batwa guides and learn about the forest, its medicines and the people who once lived within it."
+        },
+        {
+          "title": "Rainforest birding",
+          "body": "More than 350 bird species live here, including 23 found only in the Albertine Rift."
+        }
+      ]
+    },
+    {
+      "slug": "murchison-falls",
+      "name": "Murchison Falls",
+      "region": "North-western Uganda",
+      "photo": "falls",
+      "summary": "The Nile squeezed through a seven-metre gorge, with lions and elephants on the plains.",
+      "intro": "Murchison Falls National Park is Uganda’s largest protected area. The Victoria Nile forces its way through a gap only seven metres wide before dropping into the gorge below. Take a boat to the base of the falls, stand at the top, then look for lions, elephants, giraffes and buffalo on the Buligi plains.",
+      "bestTime": "December to February and June to September, in the drier months",
+      "gettingThere": "About 5 to 6 hours by road from Kampala, or a 45-minute flight to Pakuba",
+      "highlights": [
+        {
+          "title": "Top of the falls",
+          "body": "Stand beside the Nile as it thunders through a seven-metre gap and into the gorge below."
+        },
+        {
+          "title": "Nile boat cruise",
+          "body": "Sail upstream to the base of the falls, past hippos, crocodiles and fish eagles."
+        },
+        {
+          "title": "Big Five game drives",
+          "body": "Search the Buligi plains for lions, elephants, buffalo and giraffes, with rhino tracking at Ziwa on the way."
+        }
+      ]
+    },
+    {
+      "slug": "queen-elizabeth",
+      "name": "Queen Elizabeth National Park",
+      "region": "Western Uganda",
+      "photo": "queen",
+      "summary": "Kazinga Channel boat cruises, tree-climbing lions and crater-dotted plains.",
+      "intro": "Queen Elizabeth National Park spreads across rolling savannah, forest and crater lakes below the Rwenzori range. The Kazinga Channel links Lake George and Lake Edward, with the highest concentration of hippos in the world. In the remote Ishasha sector, lions rest in the branches of sycamore fig trees.",
+      "bestTime": "January to February and June to September",
+      "gettingThere": "About 6 hours by road from Kampala, or a flight to Kasese or Mweya",
+      "highlights": [
+        {
+          "title": "Kazinga Channel cruise",
+          "body": "A two-hour boat trip past hippos, elephants, buffalo and waterbirds along the channel shore."
+        },
+        {
+          "title": "Tree-climbing lions",
+          "body": "Drive to Ishasha to look for lions draped across the branches of fig trees."
+        },
+        {
+          "title": "Crater lakes and Kyambura Gorge",
+          "body": "Walk around explosion craters and look for chimpanzees in the steep Kyambura Gorge."
+        }
+      ]
+    },
+    {
+      "slug": "kibale",
+      "name": "Kibale Forest",
+      "region": "Western Uganda",
+      "photo": "chimp",
+      "summary": "Chimpanzee tracking in a lush tropical rainforest, with 13 primate species.",
+      "intro": "Kibale National Park holds one of the highest densities of primates anywhere in Africa. Its moist evergreen forest is home to chimpanzees, red colobus, L’Hoest’s monkeys and more. Track a habituated chimpanzee family in the morning, then walk the Bigodi Wetland Sanctuary boardwalk near Fort Portal’s crater lakes and tea estates.",
+      "bestTime": "June to August and December to February; chimpanzee trekking runs all year",
+      "gettingThere": "About 5 to 6 hours by road from Kampala via Fort Portal",
+      "highlights": [
+        {
+          "title": "Chimpanzee tracking",
+          "body": "Follow a research-guided trail to a habituated chimpanzee family and watch them feed and play."
+        },
+        {
+          "title": "Bigodi Wetland Sanctuary",
+          "body": "A community-run boardwalk through papyrus marsh, home to turacoes, hornbills and monkeys."
+        },
+        {
+          "title": "Crater lakes and tea estates",
+          "body": "Explore the green hills around Fort Portal, with crater lakes and working tea plantations."
+        }
+      ]
+    },
+    {
+      "slug": "jinja-nile",
+      "name": "Jinja & the Nile",
+      "region": "Eastern Uganda",
+      "photo": "nile",
+      "summary": "The source of the Nile, white-water rafting and a relaxed riverside town.",
+      "intro": "Jinja sits where the Nile leaves Lake Victoria on its long journey north. The town is known as the adventure capital of East Africa, with white-water rafting, boat rides and riverside cafés. Continue east to the foothills of Mount Elgon for the Sipi Falls hike and a community coffee tour.",
+      "bestTime": "June to August and December to February; rafting runs all year",
+      "gettingThere": "About 2 to 3 hours by road from Kampala or Entebbe",
+      "highlights": [
+        {
+          "title": "Source of the Nile",
+          "body": "Take a boat to the spot where the Nile begins, with Lake Victoria stretching behind you."
+        },
+        {
+          "title": "White-water rafting",
+          "body": "A full day on the Nile with licensed guides, safety gear and plenty of grade-5 rapids."
+        },
+        {
+          "title": "Sipi Falls",
+          "body": "Hike to three waterfalls on the slopes of Mount Elgon and visit a local coffee farm."
+        }
+      ]
+    }
+  ],
+  "seasons": {
+    "rwenzori-mountains": [
+      2,
+      2,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2
+    ],
+    "bwindi": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "murchison-falls": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "queen-elizabeth": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "kibale": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "jinja-nile": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ]
+  }
+}

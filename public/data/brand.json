@@ -1,0 +1,315 @@
+{
+  "brand": {
+    "name": "Uganda Family Tours",
+    "fullName": "Uganda Family Tours",
+    "tagline": "Small-group and private safaris through Uganda",
+    "email": "safaris@ugandafamilytours.com",
+    "phone": "+256 792 234115",
+    "phoneHref": "+256792234115",
+    "address": "Kampala, Uganda",
+    "hours": "Mon to Sat, 8:00 to 19:00 East Africa time",
+    "licence": "Licensed Uganda tour operator (demo site)",
+    "social": [
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com/ugandafamilytours"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@ugandafamilytours/shorts"
+      },
+      {
+        "label": "WhatsApp",
+        "href": "https://wa.me/256792234115"
+      }
+    ]
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "to": "/"
+    },
+    {
+      "label": "Destination",
+      "to": "/destinations",
+      "menu": true
+    },
+    {
+      "label": "Tours",
+      "to": "/tours"
+    },
+    {
+      "label": "Review",
+      "to": "/reviews"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "home": {
+    "heroWord": "UGANDA",
+    "heroTitle": "Small-group and private journeys through Uganda",
+    "heroLine": "Snow peaks on the equator, mountain gorillas in Bwindi, the Nile at Murchison Falls. Every route planned by people who live here.",
+    "stats": [
+      {
+        "value": "10k+",
+        "label": "Happy travellers"
+      },
+      {
+        "value": "500+",
+        "label": "Tailor-made safaris"
+      },
+      {
+        "value": "5k+",
+        "label": "Lodge stays arranged"
+      }
+    ],
+    "discover": {
+      "eyebrow": "The Pearl of Africa",
+      "title": "Discover Uganda with Us",
+      "body": "Mist-covered mountains, crater lakes, savannah and rainforest, all in one small country. Our local guides take you from the Rwenzori ranges to Bwindi and the Nile, at the hours when the light is best and the crowds have gone."
+    },
+    "statement": {
+      "lead": "Trek the Rwenzori ranges, meet mountain gorillas in Bwindi, and cruise the Nile at Murchison Falls with our expertly curated Ugandan travel packages.",
+      "tail": "Book your dream safari today!"
+    },
+    "why": {
+      "eyebrow": "Wild and welcoming",
+      "title": "Why Travel to Uganda?",
+      "body": "Few countries pack so much into one journey: glaciers on the equator, half the world’s mountain gorillas, tree-climbing lions and the source of the Nile. Add warm local guides, comfortable lodges and food grown on the surrounding farms.",
+      "photoLabel": "Mountain gorilla",
+      "cta": "Explore More"
+    },
+    "promises": {
+      "eyebrow": "Travel with Uganda Family Tours",
+      "title": "Planned in Uganda, not in a call centre",
+      "note": "We make every step smooth, from your first message to your final airport transfer.",
+      "items": [
+        {
+          "title": "Trusted Local Network",
+          "body": "Our own guides, drivers and family-run lodges, many of whom have worked with us for over a decade."
+        },
+        {
+          "title": "Permits & Mountain Huts",
+          "body": "We secure gorilla permits, Rwenzori hut beds and park fees early, so your place is held in peak season."
+        },
+        {
+          "title": "Small Groups",
+          "body": "Never more than 12 travellers on safari, and as few as 8 on treks. A private option is available on every departure."
+        },
+        {
+          "title": "Go Further",
+          "body": "Go beyond the checklist to the Rwenzori ranges, crater lakes, Batwa communities and quiet corners of the Nile."
+        }
+      ]
+    },
+    "featured": {
+      "eyebrow": "Signature tours",
+      "title": "Journeys travellers book again",
+      "cta": "See all tours"
+    },
+    "places": {
+      "eyebrow": "Where we go",
+      "title": "From the Rwenzori peaks to the Nile"
+    },
+    "reviews": {
+      "eyebrow": "Traveller reviews",
+      "title": "Rated 4.8 from 874 reviews",
+      "cta": "Read every review"
+    }
+  },
+  "footer": {
+    "ctaTitle": "Get exclusive offers on Uganda's best safaris!",
+    "ctaBody": "One email a month with new departures, early-booking prices and stories from the Rwenzori trail.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "label": "All tours",
+            "to": "/tours"
+          },
+          {
+            "label": "Destinations",
+            "to": "/destinations"
+          },
+          {
+            "label": "Reviews",
+            "to": "/reviews"
+          },
+          {
+            "label": "Tailor-made trip",
+            "to": "/contact?type=custom"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "Contact",
+            "to": "/contact"
+          },
+          {
+            "label": "My trips",
+            "to": "/trips"
+          },
+          {
+            "label": "FAQ",
+            "to": "/contact#faq"
+          },
+          {
+            "label": "Style guide",
+            "to": "/styleguide"
+          }
+        ]
+      }
+    ],
+    "legal": "Uganda Family Tours. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "credits": "Photo credits"
+  },
+  "photoCredits": [
+    {
+      "title": "Rwenzori hero (Alexandra and Margherita peaks)",
+      "author": "Rafał Kozubek",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandra_Peak_Margherita_Peak_Rwenzori.jpg"
+    },
+    {
+      "title": "Mount Stanley, Rwenzori",
+      "author": "El.Sarmiento",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:MtStanley.jpg"
+    },
+    {
+      "title": "Rwenzori trekker",
+      "author": "Cai Tjeenk Willink",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruwenzori_Mountains_Virunga_National_Park.jpg"
+    },
+    {
+      "title": "Rwenzori plants",
+      "author": "Manuel Werner",
+      "license": "CC BY-SA 2.5",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruwenpflanzen.jpg"
+    },
+    {
+      "title": "Mountain gorilla eating leaves",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_eating.jpg"
+    },
+    {
+      "title": "Mountain gorilla in Bwindi",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorila_de_montaña_(Gorilla_beringei_beringei),_parque_nacional_de_la_Selva_Impenetrable_de_Bwindi,_Uganda,_2024-02-02,_DD_80.jpg"
+    },
+    {
+      "title": "Mountain gorilla portrait",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:068_Mountain_gorilla_close-up_at_Bwindi_Impenetrable_Forest_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "title": "Bwindi forest walk",
+      "author": "USAID Biodiversity & Forestry",
+      "license": "Public domain",
+      "licenseHref": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_(Uganda;_International_Gorilla_Conservation_Program)_(39582156234).jpg"
+    },
+    {
+      "title": "Murchison Falls",
+      "author": "NANTUMBWEJ",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Murchison_Falls,_Uganda_11.jpg"
+    },
+    {
+      "title": "Murchison Falls close-up",
+      "author": "NANTUMBWEJ",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Murchison_Falls,_Uganda_07.jpg"
+    },
+    {
+      "title": "Elephant family, Queen Elizabeth National Park",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:043_Elephant_family_at_Queen_Elizabeth_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "title": "Tree-climbing lions",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tree-climbing_lions_(Panthera_leo).jpg"
+    },
+    {
+      "title": "Alpha male chimpanzee, Kibale",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "title": "Chimpanzee in Kibale Forest",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "title": "Source of the Nile, Jinja",
+      "author": "Christopher Liberty",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Source_of_the_Nile,_Jinja_Uganda_-_international_tourist_site.jpg"
+    },
+    {
+      "title": "Source of the Nile monument",
+      "author": "Dror Feitelson",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Jinja_source_of_Nile.jpg"
+    },
+    {
+      "title": "Crater lake near Fort Portal",
+      "author": "Fiktube",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_Lake_nestled_in_Fort_Portal_02.jpg"
+    },
+    {
+      "title": "Boat on the Victoria Nile",
+      "author": "Kateregga1",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:River_Nile,_Murchison_Falls_National_Park,_Uganda_22.jpg"
+    },
+    {
+      "title": "Hippos at Kazinga Channel",
+      "author": "Kateregga1",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hippos_at_Kazinga_Channel_in_Queen_Elizabeth_National_Park.jpg"
+    },
+    {
+      "title": "Kampala skyline",
+      "author": "Andrew Regan",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Uganda-Development.JPG"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Sheery R.",
+      "from": "Leeds, UK",
+      "tour": "classic-uganda",
+      "rating": 5,
+      "date": "2026-10-21",
+      "title": "Trip of a lifetime",
+      "body": "We explored Uganda with the best people. Jackson was an incredible guide and we saw countless elephants, giraffes, buffalo, antelopes and baboons. The lodges were spectacular and made the trip even more memorable."
+    },
+    {
+      "id": "r2",
+      "name": "Scott R.",
+      "from": "Denver, USA",
+      "tour": "murchison-falls-safari",
+      "rating": 5,
+      "date": "2026-10-08",
+      "title": "Outstanding from start to finish",
+      "body": "Jackson and Lucky guided us through Murchison Falls and found animals minute after minute. Jackson’s expert eyes found them first and his stories brought the park to life. The roof-lifting Land Cruiser was comfortable and safe."
+    },
+    {
+      "id": "r3",
+      "name": "Hirsty-NZ",
+      "from": "Auckland, New Zealand",
+      "tour": "classic-uganda",
+      "rating": 5,
+      "date": "2026-09-29",
+      "title": "Wonderful family safari",
+      "body": "Our ten-day trip took in Murchison Falls, Kibale, Queen Elizabeth and Bwindi. Four lodges, four national parks and so many animals. Jackson worked patiently with us on the schedule before we booked."
+    },
+    {
+      "id": "r4",
+      "name": "Tim P.",
+      "from": "London, UK",
+      "tour": "queen-elizabeth-safari",
+      "rating": 5,
+      "date": "2026-09-14",
+      "title": "Relaxed and professional",
+      "body": "Brian was easy to talk to and worked hard to find the animals, including a leopard that we had to turn the jeep around to see. A great few days for my son and me."
+    },
+    {
+      "id": "r5",
+      "name": "Léa M.",
+      "from": "Lyon, France",
+      "tour": "rwenzori-margherita-trek",
+      "rating": 5,
+      "date": "2026-08-30",
+      "title": "Snow on the equator",
+      "body": "The seven-day trek was hard and completely worth it. Our guide, chef and porters were superb, the huts were better than expected, and reaching Margherita Peak at sunrise is a memory I will keep forever."
+    },
+    {
+      "id": "r6",
+      "name": "Marco D.",
+      "from": "Turin, Italy",
+      "tour": "kibale-chimp-trek",
+      "rating": 5,
+      "date": "2026-08-11",
+      "title": "Chimps, crater lakes and great food",
+      "body": "We spent a long time with a chimpanzee family in Kibale and never felt rushed. The Bigodi boardwalk and the crater lakes near Fort Portal were a lovely change of pace."
+    },
+    {
+      "id": "r7",
+      "name": "Aisha B.",
+      "from": "Dubai, UAE",
+      "tour": "jinja-nile-adventure",
+      "rating": 5,
+      "date": "2026-07-26",
+      "title": "Best adventure week",
+      "body": "Rafting the Nile was thrilling and the guides made us feel safe from the first briefing. The boat ride at the Source of the Nile and the coffee tour at Sipi Falls were perfect extras."
+    },
+    {
+      "id": "r8",
+      "name": "James & Ruth O.",
+      "from": "Toronto, Canada",
+      "tour": "bwindi-gorilla-3-day",
+      "rating": 5,
+      "date": "2026-07-09",
+      "title": "One hour that changed everything",
+      "body": "Trekking to the gorillas was the highlight of our lives. The forest was steep and muddy but our ranger guide set an easy pace. The Batwa visit in the afternoon was thoughtful and moving."
+    },
+    {
+      "id": "r9",
+      "name": "Daniel R.",
+      "from": "Madrid, Spain",
+      "tour": "family-uganda-safari",
+      "rating": 5,
+      "date": "2026-06-18",
+      "title": "Our kids still talk about the hippos",
+      "body": "Eight days felt easy for a family with a nine- and twelve-year-old. The boat cruises, the rhinos and the lodge pools kept everyone happy, and our guide was brilliant with the children."
+    },
+    {
+      "id": "r10",
+      "name": "Grace N.",
+      "from": "Nairobi, Kenya",
+      "tour": "rwenzori-margherita-trek",
+      "rating": 4,
+      "date": "2026-05-30",
+      "title": "A proper mountain challenge",
+      "body": "Bring layers, good boots and respect for the altitude. The vegetation is like nothing else in Africa. The summit day is long, but the porters and the team make it possible."
+    }
+  ],
+  "ratingSummary": {
+    "average": 4.8,
+    "total": 874,
+    "breakdown": [
+      731,
+      115,
+      20,
+      5,
+      3
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Uganda safe to visit right now?",
+      "a": "Uganda’s national parks are protected by the Uganda Wildlife Authority and guided tours run every day. We follow official advice daily, our guides carry phones on every route, and we will move or refund any departure that official advice says not to run."
+    },
+    {
+      "q": "Do I need a visa?",
+      "a": "Most nationalities need an e-visa before travel. Apply online through Uganda’s official visa portal before you fly. We send a checklist and invitation letter with your booking confirmation."
+    },
+    {
+      "q": "When is the best time to go?",
+      "a": "The drier seasons run from December to February and June to September. They are best for gorilla trekking, game drives and the Rwenzori trails. Uganda can be visited all year, and green-season prices are lower."
+    },
+    {
+      "q": "How fit do I need to be for the Rwenzori trek?",
+      "a": "The seven-day Margherita Peak trek is strenuous and reaches 5,109 m. You need good fitness and a head for heights. Shorter walks and the lower Rwenzori trails are easier. Guides, porters and acclimatisation days are built into the route."
+    },
+    {
+      "q": "How big are the groups?",
+      "a": "No more than 12 travellers on most safaris, 10 on the Rwenzori trek and as few as 8 on gorilla and chimpanzee treks. Every tour can also run privately for your own party."
+    },
+    {
+      "q": "What deposit do you take?",
+      "a": "A 20% deposit holds your place; the balance is due 60 days before departure. This demo site takes no payment."
+    },
+    {
+      "q": "Can you plan a tailor-made trip?",
+      "a": "Yes. Tell us your dates and interests on the contact page and a planner in Kampala will reply within one working day."
+    }
+  ],
+  "contact": {
+    "eyebrow": "Talk to a planner",
+    "title": "Plan your Uganda journey",
+    "body": "Ask about a safari, or tell us what you have in mind and we will build a route around you. A planner in our Kampala office replies within one working day.",
+    "topics": [
+      "A tour on the website",
+      "A tailor-made trip",
+      "A booking I have made",
+      "Something else"
+    ],
+    "budgets": [
+      "Under $1,500",
+      "$1,500 to $3,000",
+      "$3,000 to $5,000",
+      "Over $5,000"
+    ]
+  },
+  "countries": [
+    "United States",
+    "United Kingdom",
+    "Canada",
+    "Australia",
+    "Germany",
+    "France",
+    "Italy",
+    "Spain",
+    "Netherlands",
+    "United Arab Emirates",
+    "India",
+    "Other"
+  ]
+}
