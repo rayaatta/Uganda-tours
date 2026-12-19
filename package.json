@@ -1,0 +1,11 @@
+{
+  "name": "uganda-family-tours",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check worker.js && node --check server.mjs && for f in public/js/*.js public/js/pages/*.js; do node --check \"$f\" || exit 1; done && echo JS syntax OK"
+  }
+}
